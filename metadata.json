@@ -1,0 +1,7 @@
+{
+  "name": "Lake San Marcos Family Medicine",
+  "description": "A modern, professional medical clinic website featuring deep blue gradients, clean UI components, and a mobile-first responsive design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
